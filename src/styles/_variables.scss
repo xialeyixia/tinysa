@@ -1,0 +1,66 @@
+// 导入Sass模块
+@use 'sass:map';
+
+// 颜色变量
+$primary-color: #646cff;
+$primary-hover: #535bf2;
+$secondary-color: #42b883;
+$text-color: rgba(255, 255, 255, 0.87);
+$text-color-light: #213547;
+$bg-color: #242424;
+$bg-color-light: #ffffff;
+$card-bg: rgba(255, 255, 255, 0.05);
+$card-bg-light: rgba(0, 0, 0, 0.02);
+$border-color: rgba(255, 255, 255, 0.1);
+$border-color-light: rgba(0, 0, 0, 0.1);
+$text-muted: #888;
+
+// 响应式断点
+$breakpoints: (
+    mobile: 768px,
+    tablet: 1024px,
+    desktop: 1440px,
+    large: 1920px
+);
+
+// 字体大小
+$font-sizes: (
+    xs: 12px,
+    sm: 14px,
+    base: 16px,
+    lg: 18px,
+    xl: 20px,
+    '2xl': 24px,
+    '3xl': 30px,
+    '4xl': 36px,
+    '5xl': 48px
+);
+
+// 间距
+$spacings: (
+    xs: 0.25rem,
+    sm: 0.5rem,
+    base: 1rem,
+    lg: 1.5rem,
+    xl: 2rem,
+    '2xl': 3rem,
+    '3xl': 4rem,
+    '4xl': 6rem
+);
+
+// 圆角
+$border-radius: (
+    sm: 4px,
+    base: 8px,
+    lg: 12px,
+    xl: 16px,
+    full: 9999px
+);
+
+// 阴影
+$shadows: (
+    sm: 0 2px 8px rgba(0, 0, 0, 0.1),
+    base: 0 4px 12px rgba(0, 0, 0, 0.15),
+    lg: 0 8px 25px rgba(0, 0, 0, 0.2),
+    xl: 0 12px 40px rgba(0, 0, 0, 0.25)
+);
