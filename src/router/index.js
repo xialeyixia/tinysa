@@ -1,7 +1,14 @@
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHashHistory } from 'vue-router'
 import Home from '../views/Home.vue'
 import About from '../views/About.vue'
 import Settings from '../views/Settings.vue'
+import RFDetector from '../views/RFDetector.vue'
+import AlarmManager from '../views/AlarmManager.vue'
+import ScanPlot from '../views/ScanPlot.vue'
+import ScanRuntime from '../views/ScanRuntime.vue'
+import EditAlarm from '../views/EditAlarm.vue'
+import License from '../views/License.vue'
+import PanelMonitor from '../views/PanelMonitor.vue'
 
 const routes = [
     {
@@ -32,6 +39,69 @@ const routes = [
         },
     },
     {
+        path: '/rf',
+        name: 'RFDetector',
+        component: RFDetector,
+        meta: {
+            title: 'RF Detector Record',
+            description: 'RF Detector main workspace',
+        },
+    },
+    {
+        path: '/alarms',
+        name: 'AlarmManager',
+        component: AlarmManager,
+        meta: {
+            title: 'alarm.title',
+            description: 'alarm.description',
+        },
+    },
+    {
+        path: '/scan-plot',
+        name: 'ScanPlot',
+        component: ScanPlot,
+        meta: {
+            title: 'scanplot.title',
+            description: 'scanplot.description',
+        },
+    },
+    {
+        path: '/scan-runtime',
+        name: 'ScanRuntime',
+        component: ScanRuntime,
+        meta: {
+            title: 'runtime.title',
+            description: 'runtime.description',
+        },
+    },
+    {
+        path: '/alarm-edit',
+        name: 'EditAlarm',
+        component: EditAlarm,
+        meta: {
+            title: 'editAlarm.title',
+            description: 'editAlarm.description',
+        },
+    },
+    {
+        path: '/license',
+        name: 'License',
+        component: License,
+        meta: {
+            title: 'license.title',
+            description: 'license.description',
+        },
+    },
+    {
+        path: '/panel-monitor',
+        name: 'PanelMonitor',
+        component: PanelMonitor,
+        meta: {
+            title: 'panel.title',
+            description: 'panel.description',
+        },
+    },
+    {
         path: '/:pathMatch(.*)*',
         name: 'NotFound',
         component: () => import('../views/NotFound.vue'),
@@ -43,7 +113,7 @@ const routes = [
 ]
 
 const router = createRouter({
-    history: createWebHistory(),
+    history: createWebHashHistory(),
     routes,
     scrollBehavior(to, from, savedPosition) {
         if (savedPosition) {

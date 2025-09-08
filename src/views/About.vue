@@ -63,11 +63,6 @@ import { useI18n } from 'vue-i18n'
 import { 
   Check, 
   ArrowLeft,
-  Vue,
-  Vite,
-  ElementPlus,
-  Language,
-  Monitor
 } from '@element-plus/icons-vue'
 
 const router = useRouter()
@@ -82,34 +77,6 @@ const techStack = computed(() => [
     icon: 'Vue',
     type: 'success'
   },
-  {
-    name: 'Vite',
-    description: t('about.technology.vite.description'),
-    version: '7.1.2',
-    icon: 'Vite',
-    type: 'warning'
-  },
-  {
-    name: 'Element Plus',
-    description: t('about.technology.element.description'),
-    version: '2.4.4',
-    icon: 'ElementPlus',
-    type: 'primary'
-  },
-  {
-    name: 'Vue Router',
-    description: t('about.technology.router.description'),
-    version: '4.2.5',
-    icon: 'Language',
-    type: 'info'
-  },
-  {
-    name: 'Pinia',
-    description: t('about.technology.pinia.description'),
-    version: '2.1.7',
-    icon: 'Monitor',
-    type: 'danger'
-  }
 ])
 
 // 功能特性

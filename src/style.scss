@@ -148,7 +148,7 @@ button {
 #app {
     max-width: 1280px;
     margin: 0 auto;
-    padding: 2rem;
+    padding: 0 2rem;
     text-align: center;
     width: 100%;
     box-sizing: border-box;
@@ -157,28 +157,28 @@ button {
 // 响应式应用容器
 @include respond-below(mobile) {
     #app {
-        padding: 1rem;
+        padding: 0 1rem;
         max-width: 100%;
     }
 }
 
 @include respond-to(tablet) {
     #app {
-        padding: 2.5rem;
+        padding: 0 2.5rem;
         max-width: 1200px;
     }
 }
 
 @include respond-to(desktop) {
     #app {
-        padding: 3rem;
+        padding: 0 3rem;
         max-width: 1400px;
     }
 }
 
 @include respond-to(large) {
     #app {
-        padding: 4rem;
+        padding: 0 4rem;
         max-width: 1600px;
     }
 }

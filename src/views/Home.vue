@@ -8,6 +8,7 @@
         <el-button type="primary" size="large" @click="goToAbout">
           {{ $t('home.learnMore') }}
         </el-button>
+        <el-button size="large" type="success" @click="goToRF">RF Detector</el-button>
         <el-button size="large" @click="goToSettings">
           {{ $t('home.settings') }}
         </el-button>
@@ -46,10 +47,7 @@ import { useI18n } from 'vue-i18n'
 import { 
   Star, 
   Setting, 
-  Globe, 
   Clock, 
-  Palette, 
-  Shield 
 } from '@element-plus/icons-vue'
 
 const router = useRouter()
@@ -58,29 +56,11 @@ const { t } = useI18n()
 // 功能特性
 const features = computed(() => [
   {
-    id: 1,
-    icon: 'Globe',
-    title: t('home.features.i18n.title'),
-    description: t('home.features.i18n.description')
-  },
-  {
-    id: 2,
-    icon: 'Palette',
-    title: t('home.features.responsive.title'),
-    description: t('home.features.responsive.description')
-  },
-  {
     id: 3,
     icon: 'Clock',
     title: t('home.features.realtime.title'),
     description: t('home.features.realtime.description')
   },
-  {
-    id: 4,
-    icon: 'Shield',
-    title: t('home.features.modern.title'),
-    description: t('home.features.modern.description')
-  }
 ])
 
 // 统计数据
@@ -109,6 +89,10 @@ const goToAbout = () => {
 
 const goToSettings = () => {
   router.push('/settings')
+}
+
+const goToRF = () => {
+  router.push('/rf')
 }
 </script>
 
